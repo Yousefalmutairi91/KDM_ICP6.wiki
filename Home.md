@@ -19,7 +19,6 @@ SC#1:
 
 In the above screenshot, I used the "chunksize" parameter which is used to see how many times the number of documents is used in each training chunk.
 
-(corpus, num_topics = 10, id2word=dictionary, passes=30, alpha='auto', eta=0.90, chunksize=2000)
 
 
 SC#2: 
