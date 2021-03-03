@@ -30,14 +30,13 @@ SC#3:
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/3.png?raw=true)
 
 
-In addition, the table below shows the hyperparameters that I used and the coherence scores. As shown in the screenshot, the coherence score that we got is too similar to in each hyperparameter and I wouldn't notice the difference. Therefore, I can't decide which one has the best value.
 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/LDA%20model%20and%20Coherence%20score%20table.png?raw=true)
 
+In addition, the table below shows the hyperparameters that I used and the coherence scores. As shown in the screenshot, the coherence score that we got is too similar to in each hyperparameter and I wouldn't notice the difference. Therefore, I can't decide which one has the best value.
 
 ## d. Video link
 
-[Video link](https://drive.google.com/file/d/1IYlyOGRzC5_KXbAuK7hGpPwse3cf7fL6/view?usp=sharing)
 
 
 ## e. Conclusion
