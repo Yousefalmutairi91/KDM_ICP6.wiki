@@ -12,7 +12,7 @@ The object of this project is to help us to analyze text and to classify text in
 
 ## c. Design/ implementation (include screenshots with explanations)
 
-Each bubble on the left-side circle plot exemplifies a topic. The larger bubble, the more prevalent is that topic. On the other hand, the right-sidebar chart represents each word in the corpus.
+Each bubble on the left-side circle plot exemplifies a topic. The larger bubble, the more prevalent is that topic. On the other hand, the right-sidebar chart represents the overall term frequency (Blue) and the estimated term frequency within the selected topic(Red).
 
 SC#1: 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/1.png?raw=true)
@@ -23,12 +23,14 @@ In the above screenshot, I used the "chunksize" parameter which is used to see h
 SC#2: 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/3.png?raw=true)
 
+In this screenshot, I changed the alpha value from 'auto' to 'symmetric' and decrease .20 in the eta.  I noticed that all the topics are overlapped except the 1 & 4 bubbles.
 
 
 
 SC#3: 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/3.png?raw=true)
 
+Here, I replaced "alpha" with "per_word_topics" hyperparameter. "per_word_topics"  is to sort a list of topics in subsiding order of most likely topics for that word. Also, I decrease the "passes" value to 5 and increase "chunksize" value to 5000. The result is I got more bubbles with different sizes. (20 bubbles)
 
 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/LDA%20model%20and%20Coherence%20score%20table.png?raw=true)
