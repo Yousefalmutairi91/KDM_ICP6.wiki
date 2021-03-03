@@ -21,7 +21,7 @@ In the above screenshot, I used the "chunksize" parameter which is used to see h
 
 
 SC#2: 
-![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/3.png?raw=true)
+![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/2.png?raw=true)
 
 In this screenshot, I changed the alpha value from 'auto' to 'symmetric' and decrease .20 in the eta.  I noticed that all the topics are overlapped except the 1 & 4 bubbles.
 
