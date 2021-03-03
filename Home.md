@@ -12,13 +12,12 @@ The object of this project is to help us to analyze text and to classify text in
 
 ## c. Design/ implementation (include screenshots with explanations)
 
-I have changed 3 hyperparameters in the code and each time I change and remove some hyperparameters. 
+Each bubble on the left-side circle plot exemplifies a topic. The larger bubble, the more prevalent is that topic. On the other hand, the right-sidebar chart represents each word in the corpus.
 
 SC#1: 
 ![](https://github.com/Yousefalmutairi91/KDM_ICP6/blob/main/screenshots/1.png?raw=true)
 
-In the above screenshot, I used the "chunksize" parameter which is used to see how many times the number of documents is used in each training chunk.
-
+In the above screenshot, I used the "chunksize" parameter which is used to see how many times the number of documents is used in each training chunk. So, I can figure out that there are overlaps in 6 and 7 and it's too small and more similar. On another side, as much as the bubble is far away from another one like  2 and 4 that means they have different topics and they did not have any similar words.
 
 
 SC#2: 
