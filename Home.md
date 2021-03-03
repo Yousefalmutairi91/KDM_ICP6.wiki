@@ -39,7 +39,7 @@ This table shows that the hyperparameters that I used and the coherence scores. 
 
 ## d. Video link
 
-
+[https://drive.google.com/file/d/1IjLyolXG36YAz49hvw1I4hCvFM7AxmUf/view?usp=sharing](https://drive.google.com/file/d/1IjLyolXG36YAz49hvw1I4hCvFM7AxmUf/view?usp=sharing)
 
 ## e. Conclusion
 
